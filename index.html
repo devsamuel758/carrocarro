@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Loja de Carros — Vitrine</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="description" content="Concessionária — inventário, galeria, contato e agendamento de test drive">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div style="display:flex;align-items:center;gap:18px">
+          <h1 class="brand">Loja de Carros</h1>
+          <p class="tagline" style="color:rgba(255,255,255,0.85);margin:0">Modelos novos e seminovos</p>
+        </div>
+        <nav class="nav" aria-label="Menu principal">
+          <button class="nav-btn active" data-target="home">Home</button>
+          <button class="nav-btn" data-target="inventory">Inventário</button>
+          <button class="nav-btn" data-target="offers">Ofertas</button>
+          <button class="nav-btn" data-target="gallery">Galeria</button>
+          <button class="nav-btn" data-target="about">Sobre</button>
+          <button class="nav-btn" data-target="contact">Contato</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main">
+      <!-- Home / Hero -->
+      <section id="home" class="tab-section">
+        <div class="hero">
+          <div>
+            <h2>Seu próximo carro está aqui</h2>
+            <p>Escolha entre modelos selecionados, garantia e atendimento especializado.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" data-target="inventory">Ver Inventário</a>
+              <a class="btn btn-outline" data-target="contact">Agendar Test Drive</a>
+            </div>
+            <div class="features" style="margin-top:18px">
+              <span class="feature-pill">Financiamento</span>
+              <span class="feature-pill">Garantia</span>
+              <span class="feature-pill">Troca</span>
+            </div>
+            <div class="mascot-badge" id="mascot-badge">
+              <div class="mascot-rabbit"></div>
+              <span>Conhece nosso mascote? 🎀</span>
+            </div>
+          </div>
+          <div class="hero-right">
+            <picture>
+              <source media="(max-width:600px)" srcset="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=600&q=60">
+              <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=900&q=60" alt="Carro destaque"/>
+            </picture>
+            <div class="mascot-container" id="mascot-container">
+              <img src="./Coelho.png" alt="Coelho roxo mascote" class="rabbit-image">
+              <div class="mascot-bubble">Bem-vindo à Loja de Carros!</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inventário (populado por JS) -->
+      <section id="inventory" class="tab-section hidden">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <h2>Inventário</h2>
+          <div style="color:var(--muted)">Mostrando <strong id="inventory-count">0</strong> veículos</div>
+        </div>
+        <div id="inventory-grid" class="grid" aria-live="polite"></div>
+      </section>
+
+      <!-- Ofertas / Promoções -->
+      <section id="offers" class="tab-section hidden">
+        <h2>Ofertas Especiais</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Entrada facilitada</h3>
+            <p>Até 60 meses com parcelas que cabem no bolso.</p>
+          </div>
+          <div class="card">
+            <h3>Descontos exclusivos</h3>
+            <p>Condições especiais para clientes fidelidade.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galeria -->
+      <section id="gallery" class="tab-section hidden">
+        <h2>Galeria</h2>
+        <div class="gallery-grid">
+          <img src="./images/gal1.png" alt="gal1">
+          <img src="./images/gal2.png" alt="gal2">
+          <img src="./Coelho.png" alt="Mascote coelho">
+          <img src="./images/gal4.png" alt="gal4">
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section id="about" class="tab-section hidden">
+        <h2>Sobre Nós</h2>
+        <p>A Loja de Carros nasceu da paixão por automóveis. Atendemos com transparência e variedade para você encontrar o carro ideal.</p>
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>Missão</h3>
+            <p>Conectar pessoas aos carros dos seus sonhos.</p>
+          </div>
+          <div class="info-card">
+            <h3>Visão</h3>
+            <p>Ser referência local em qualidade e atendimento.</p>
+          </div>
+          <div class="info-card">
+            <h3>Valores</h3>
+            <p>Transparência, confiança e paixão por carros.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section id="contact" class="tab-section hidden">
+        <h2>Contato</h2>
+        <div class="contact-grid">
+          <form id="contact-form" class="contact-form" aria-label="Formulário de contato">
+            <label>Nome
+              <input type="text" name="name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" required>
+            </label>
+            <label>Telefone
+              <input type="tel" name="phone">
+            </label>
+            <label>Mensagem
+              <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+
+          <aside class="contact-info" aria-label="Informações de contato">
+            <h3>Nosso Atendimento</h3>
+            <p><strong>Telefone:</strong> (11) 99999-9999</p>
+            <p><strong>Email:</strong> vendas@lojadecarros.local</p>
+            <p><strong>Endereço:</strong> Rua Exemplo, 123 — Cidade</p>
+            <div class="map-placeholder">Mapa (substitua por embed)</div>
+          </aside>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <p style="margin:0;color:white">© 2026 Loja de Carros</p>
+          <div style="color:var(--muted)">Siga-nos: Instagram · Facebook · WhatsApp</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal de detalhes do veículo -->
+    <div id="car-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-content">
+        <button id="modal-close" class="modal-close">×</button>
+        <h3 id="modal-title">Detalhes do Veículo</h3>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,397 @@
+:root {
+    --bg1: #ff5f6d;
+    --bg2: #ffc371;
+    --accent: #00d4ff;
+    --dark: #0f1724;
+    --muted: #6b7280;
+    --card-bg: rgba(255, 255, 255, 0.06);
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    margin: 0;
+    color: var(--dark);
+    background: linear-gradient(135deg, var(--bg1), var(--bg2));
+    min-height: 100vh
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 20px;
+    width: calc(100% - 40px);
+}
+
+.site-header {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    backdrop-filter: blur(6px);
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+.brand {
+    color: white;
+    margin: 0;
+    font-size: 1.6rem;
+    letter-spacing: 1px
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: transparent;
+    border: 0;
+    color: rgba(255, 255, 255, 0.9);
+    padding: 12px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600
+}
+
+.nav-btn:hover {
+    transform: translateY(-2px)
+}
+
+.nav-btn.active {
+    background: rgba(0, 0, 0, 0.18);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12)
+}
+
+.main {
+    padding: 28px 20px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.00));
+    border-radius: 12px;
+    margin-top: 20px
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.hero img {
+    width: clamp(220px, 45%, 680px);
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    height: auto;
+}
+
+.hero h2 {
+    font-size: 2.2rem;
+    margin: 0 0 10px
+}
+
+.cta-row {
+    margin-top: 12px;
+    display: flex;
+    gap: 10px
+}
+
+.btn {
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    display: inline-block
+}
+
+.btn-primary {
+    background: var(--dark);
+    color: white
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white
+}
+
+.hidden {
+    display: none
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 12px
+}
+
+.card {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+    padding: 12px;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15)
+}
+
+.car-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px
+}
+
+.card h3 {
+    margin: 10px 0 6px
+}
+
+.price {
+    color: var(--accent);
+    font-weight: 700
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px
+}
+
+.info-cards {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px
+}
+
+.info-card {
+    flex: 1;
+    background: var(--card-bg);
+    padding: 14px;
+    border-radius: 10px;
+    color: white
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 20px
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 16px;
+    border-radius: 10px
+}
+
+.contact-form label {
+    display: flex;
+    flex-direction: column;
+    color: white
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: transparent;
+    color: white
+}
+
+.contact-info {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 16px;
+    border-radius: 10px;
+    color: white
+}
+
+.map-placeholder {
+    height: 160px;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.12), rgba(255, 255, 255, 0.02));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-top: 12px
+}
+
+/* Mascote - Coelho Roxo */
+.hero-right {
+    position: relative;
+    flex: 1 1 320px;
+    min-width: 260px;
+}
+
+.mascot-container {
+    position: absolute;
+    bottom: -20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.rabbit {
+    width: 120px;
+    height: 140px;
+    position: relative;
+    animation: bounce 2.5s ease-in-out infinite;
+}
+
+.rabbit-image {
+    width: clamp(80px, 18vw, 140px);
+    height: auto;
+    max-height: 180px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 20px rgba(194, 145, 211, 0.5));
+    animation: bounce 2.5s ease-in-out infinite;
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+.mascot-bubble {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: bubble-float 3s ease-in-out infinite;
+}
+
+@keyframes bubble-float {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.9;
+    }
+    50% {
+        transform: translateY(-8px) scale(1.05);
+        opacity: 1;
+    }
+}
+
+.mascot-badge {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: white;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.mascot-rabbit {
+    width: 24px;
+    height: 24px;
+    background: #c291d3;
+    border-radius: 50%;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(194, 145, 211, 0.4);
+}
+
+.mascot-rabbit::before,
+.mascot-rabbit::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 16px;
+    background: #c291d3;
+    border-radius: 50%;
+    top: -8px;
+}
+
+.mascot-rabbit::before {
+    left: 4px;
+    transform: rotate(-20deg);
+}
+
+.mascot-rabbit::after {
+    right: 4px;
+    transform: rotate(20deg);
+}
+
+.site-footer {
+    margin-top: 20px;
+    padding: 18px 0;
+    color: white
+}
+
+.media-reflow {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        gap: 14px;
+    }
+
+    .mascot-container {
+        position: static;
+        margin-top: 18px;
+        transform: none;
+        right: auto;
+        bottom: auto;
+        align-self: center;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-cards {
+        flex-direction: column;
+    }
+
+    .nav {
+        gap: 6px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+@media (max-width: 600px) {
+    .brand {
+        font-size: 1.2rem;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .cta-row { flex-wrap: wrap; }
+
+    .mascot-bubble { font-size: 0.8rem; padding: 8px 12px }
+
+    .rabbit-image { width: clamp(64px, 22vw, 120px); }
+}
